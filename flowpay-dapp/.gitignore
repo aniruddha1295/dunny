@@ -1,0 +1,110 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# ================================
+# FlowPay DApp Specific Ignores
+# ================================
+
+# API Keys & Sensitive Data
+lighthouse-api-key.txt
+flow-private-key.txt
+1inch-api-key.txt
+
+# Development Files
+/temp/
+/scratch/
+/notes/
+*.temp
+*.tmp
+
+# Flow Development
+flow.json.backup
+/flow/accounts/
+/flow/transactions/temp/
+
+# File Uploads (local testing)
+/public/uploads/
+/uploads/
+uploaded-files/
+
+# Build Artifacts
+/dist/
+/.turbo/
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Generated Files
+Thumbs.db
+*.DS_Store
+.AppleDouble
+.LSOverride
+
+# Lighthouse Storage Cache
+lighthouse-cache/
+ipfs-cache/
+
+# 1inch DEX Cache
+oneinch-cache/
+
+# ETH Global Submission Files (keep these local until submission)
+demo-video.mp4
+screenshots/
+submission-assets/
+
+# Performance & Analytics
+.lighthouse/
+bundle-analyzer/
+
+# Backup Files
+*.backup
+*.bak
+*.orig
